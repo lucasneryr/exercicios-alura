@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+    <head>
+        <meta charset='UTF-8'>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+        <title>Jogo Número Secreto</title>
+    </head>
+    <body>
+        <header>
+
+        </header>
+        <main>
+            <h1>LISTA DE EXERCÍCIOS ALURA</h1>
+            <p>Aqui você tem todos os exercícios feitos na ALURA por Lucas!</p>
+            <ol>
+                <li class="li1">Número secreto</li>
+                <li class="li2">Contando de 1 a 10</li>
+                <li class="li3">Contando de 10 a 0</li>
+                <li class="li4">Contando até número escolhido no console</li>
+            <br>
+            <p>Próximo exercício...</p>
+            <button onclick="exercicio()">Escolher exercício</button>
+            </button>
+            <script>
+                
+                
+//escolher ID
+        function exercicio() {
+                    let exercicioescolhido = prompt("Escolha o ID do exercício");
+                    console.log("exercício escolhido:" + exercicioescolhido);
+
+//exercício 1
+            if (exercicioescolhido == 1) {
+                alert('Bem vindo ao jogo do número secreto!');
+                let numeroSecreto = Math.floor(Math.random() * 10) + 1;
+                let tentativas = 3;
+                let chute;
+                while (tentativas > 0 && chute != numeroSecreto) {
+                    chute = prompt('Escolha um número de 1 a 10')
+                    if (chute == numeroSecreto) {
+                        alert(' parabéns tu ganhou!! ');
+                    } else {
+                        if (chute > numeroSecreto) {
+                        alert(`o número secreto é menor que ${chute}`);
+                        } else {
+                        alert (`o numero secreto é maior que ${chute}`);
+                    }
+                    tentativas--;
+                    }}
+                if (tentativas == 0 && chute != numeroSecreto) {
+                  alert(`Suas tentativas acabaram! O número secreto era ${numeroSecreto}.`);
+                }
+            }
+//exercício 2
+            if (exercicioescolhido == 2) {
+                crescente = 0;
+
+                while (crescente < 10) {
+                    crescente += 1;
+                    alert (`Contando até 10: ${crescente}`)
+
+                }
+            }
+//exercício 3
+            if (exercicioescolhido == 3) {
+                decrescente = 11;
+
+                while (decrescente != 0) {
+                    decrescente -= 1;
+                    alert (`Indo de 10 a 0: ${decrescente}`);
+                }
+            }
+
+            if (exercicioescolhido == 4) {
+                let numeroobjetivo = prompt("escolha um número para contar de 0 até ele");
+                let contador = 0;
+
+                while (contador <= numeroobjetivo) {
+                console.log("contando:" + contador);
+                contador++;
+                }
+            }
+
+        }
+            </script>
+        </main>
+        <footer>
+        </footer>
+    </body>
+
+
+
+
+</html>
